@@ -1,0 +1,6 @@
+host = "genommalab-mediosdigitales.cgkb305m9bb6.us-east-1.rds.amazonaws.com"
+user = "admin"
+password = "M3d10sh8_D1g1t4l"
+port = 3306
+database = "mediosdigitales"
+debug = true
